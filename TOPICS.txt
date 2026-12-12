@@ -1,0 +1,7 @@
+action
+dinosaur
+run-and-gun
+shooter
+browser-game
+html5-canvas
+javascript
